@@ -796,13 +796,13 @@
         "uuid": "e21475d3-34e8-465a-a97c-4656c3f3ec1e"
       }
     ],
-    "used_designators": "",
+    "used_designators": "NT1-2,#PWR44-47",
     "variants": []
   },
   "sheets": [
     [
       "e21475d3-34e8-465a-a97c-4656c3f3ec1e",
-      "Untitled"
+      "Latch_AMS_IMD"
     ]
   ],
   "text_variables": {},
