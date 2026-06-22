@@ -8277,18 +8277,6 @@
 				(justify bottom)
 			)
 		)
-		(property "Package" "SOD-123F Diotec"
-			(at 236.22 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
 		(property "Price" ""
 			(at 236.22 68.58 0)
 			(hide yes)
@@ -9790,7 +9778,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Latch_lib:IRFR220"
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
 			(at 233.68 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -9837,18 +9825,6 @@
 			)
 		)
 		(property "Description_1" "N-Channel 200 V 4.6A (Tc) 50W (Tc) Surface Mount TO-252AA"
-			(at 233.68 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "None"
 			(at 233.68 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10332,18 +10308,6 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.2mm"
-			(at 168.91 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "SOD-123F Diotec"
 			(at 168.91 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -11703,7 +11667,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1F"
+		(property "Value" "0.1uF"
 			(at 124.46 142.2462 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11843,18 +11807,6 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.2mm"
-			(at 236.22 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "SOD-123F Diotec"
 			(at 236.22 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -12147,18 +12099,6 @@
 			)
 		)
 		(property "Description_1" "N-Channel 200 V 4.6A (Tc) 50W (Tc) Surface Mount TO-252AA"
-			(at 220.98 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "None"
 			(at 220.98 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12687,7 +12627,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Latch_lib:WE-PD2A_7850"
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_LPS4018"
 			(at 85.09 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -13567,18 +13507,6 @@
 				(justify bottom)
 			)
 		)
-		(property "Package" "SOIC-14 Texas Instruments"
-			(at 77.47 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
 		(property "Price" "None"
 			(at 77.47 137.16 0)
 			(hide yes)
@@ -13927,18 +13855,6 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.2mm"
-			(at 168.91 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "SOD-123F Diotec"
 			(at 168.91 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -14691,18 +14607,6 @@
 				(justify bottom)
 			)
 		)
-		(property "Package" "SO14-14 Nexperia USA Inc."
-			(at 153.67 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
 		(property "OC_FARNELL" ""
 			(at 153.67 152.4 0)
 			(hide yes)
@@ -15033,7 +14937,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Latch_lib:IRFR220"
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
 			(at 233.68 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -15080,18 +14984,6 @@
 			)
 		)
 		(property "Description_1" "N-Channel 200 V 4.6A (Tc) 50W (Tc) Surface Mount TO-252AA"
-			(at 233.68 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "None"
 			(at 233.68 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -15669,18 +15561,6 @@
 			)
 		)
 		(property "Description_1" "N-Channel 200 V 4.6A (Tc) 50W (Tc) Surface Mount TO-252AA"
-			(at 223.52 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "None"
 			(at 223.52 90.17 0)
 			(hide yes)
 			(show_name no)
