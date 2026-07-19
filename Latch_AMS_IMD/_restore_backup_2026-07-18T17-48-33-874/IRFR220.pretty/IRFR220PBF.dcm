@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP IRFR220PBF
+D N-Channel 200 V 4.8A (Tc) 2.5W (Ta), 42W (Tc) Surface Mount DPAK , 800mOhm , -55C ~ 150C (TJ)
+K
+F https://www.vishay.com/docs/91270/sihfr220.pdf
+$ENDCMP
+#
+#End Doc Library

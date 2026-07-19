@@ -51,7 +51,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "00000000_00000000_00002a8a_aaaaaa0f",
+    "visible_layers": "00000000_00000000_00002a8a_aaaaaaaf",
     "zone_display_mode": 0
   },
   "git": {
@@ -90,15 +90,15 @@
       9
     ],
     "col_widths": [
-      156,
-      141,
-      103,
+      100,
+      90,
+      82,
+      67,
       71,
-      103,
-      103,
-      103,
-      74,
-      103,
+      84,
+      72,
+      71,
+      66,
       40
     ],
     "custom_group_rules": [],

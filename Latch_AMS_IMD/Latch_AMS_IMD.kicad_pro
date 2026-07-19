@@ -212,7 +212,8 @@
       "track_widths": [
         0.0,
         0.35,
-        0.5
+        0.5,
+        1.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -796,7 +797,7 @@
         "uuid": "e21475d3-34e8-465a-a97c-4656c3f3ec1e"
       }
     ],
-    "used_designators": "",
+    "used_designators": "Q1-4,U1,U6-7,K3,K5,C1,D3,#PWR11,#PWR44-45,#PWR48,R8,R10",
     "variants": []
   },
   "sheets": [
