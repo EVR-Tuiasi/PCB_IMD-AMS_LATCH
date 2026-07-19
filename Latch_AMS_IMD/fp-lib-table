@@ -1,5 +1,8 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "Library") (type "KiCad") (uri "${KIPRJMOD}/Library.pretty") (options "") (descr ""))
-	(lib (name "Latch_AMS_IMD") (type "KiCad") (uri "D:/Personal/Github_Personal/PCB_IMD-AMS_LATCH/Latch_AMS_IMD.pretty") (options "") (descr ""))
+	(lib (name "Latch_AMS_IMD") (type "KiCad") (uri "C:/Users/iojal/Documents/Formula/PCB_IMD-AMS_LATCH/Latch_AMS_IMD.pretty") (options "") (descr ""))
+	(lib (name "CD74HC74E") (type "KiCad") (uri "${KIPRJMOD}/CD74HC74E.pretty") (options "") (descr ""))
+	(lib (name "LM393N") (type "KiCad") (uri "${KIPRJMOD}/LM393N.pretty") (options "") (descr ""))
+	(lib (name "RT314012") (type "KiCad") (uri "${KIPRJMOD}/RT314012.pretty") (options "") (descr ""))
 )

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LM393N_NOPB
+D Low Power Low Offset Voltage Dual Comparator
+K
+F http://www.ti.com/lit/gpn/lm393-n
+$ENDCMP
+#
+#End Doc Library

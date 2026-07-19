@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "CD74HC74E") (type "KiCad") (uri "${KIPRJMOD}/CD74HC74E.pretty/CD74HC74E.kicad_sym") (options "") (descr ""))
+	(lib (name "LM393N_NOPB") (type "KiCad") (uri "${KIPRJMOD}/LM393N.pretty/LM393N_NOPB.kicad_sym") (options "") (descr ""))
+	(lib (name "RT314012") (type "KiCad") (uri "${KIPRJMOD}/RT314012.pretty/RT314012.kicad_sym") (options "") (descr ""))
+)
