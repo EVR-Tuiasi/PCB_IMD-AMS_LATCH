@@ -6521,10 +6521,22 @@
 		(uuid "0f120ba2-ba4c-45a1-8161-5644c8cad61c")
 	)
 	(junction
+		(at 109.22 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "10d15bec-e4c6-4237-8246-99910d9deb14")
+	)
+	(junction
 		(at 62.23 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "12f6739a-19aa-41c1-bcd6-9b540715e344")
+	)
+	(junction
+		(at 109.22 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ca3fa67-c459-425a-9fc0-a349b8a4142c")
 	)
 	(junction
 		(at 245.11 30.48)
@@ -6872,6 +6884,16 @@
 			(type default)
 		)
 		(uuid "0ee18aae-0cc6-4b58-b903-8e51ab58ee00")
+	)
+	(wire
+		(pts
+			(xy 109.22 48.26) (xy 110.49 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f08ebdb-aa24-4119-86c7-0487543a4f79")
 	)
 	(wire
 		(pts
@@ -7336,6 +7358,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 45.72) (xy 109.22 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4518a1ac-6f58-4054-ba76-7b36d604caa8")
+	)
+	(wire
+		(pts
 			(xy 64.77 33.02) (xy 80.01 33.02)
 		)
 		(stroke
@@ -7586,16 +7618,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 36.83) (xy 110.49 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d1765c3-82a5-4b70-a182-9634cf20bef3")
-	)
-	(wire
-		(pts
 			(xy 13.97 135.89) (xy 13.97 152.4)
 		)
 		(stroke
@@ -7753,6 +7775,16 @@
 			(type default)
 		)
 		(uuid "8066743b-c729-4551-8ab5-ba6250097cf6")
+	)
+	(wire
+		(pts
+			(xy 109.22 39.37) (xy 110.49 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80bb3906-3a4a-46ab-92a1-09fa31d68633")
 	)
 	(wire
 		(pts
@@ -7997,6 +8029,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 45.72) (xy 109.22 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91536b5c-6d7e-40ac-8145-93d823986cf5")
+	)
+	(wire
+		(pts
 			(xy 163.83 160.02) (xy 165.1 160.02)
 		)
 		(stroke
@@ -8094,6 +8136,16 @@
 			(type default)
 		)
 		(uuid "a6b94a42-c9ab-400b-8646-7c206ac1f06e")
+	)
+	(wire
+		(pts
+			(xy 109.22 36.83) (xy 109.22 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa103962-621e-43de-af5c-f7148a1051cc")
 	)
 	(wire
 		(pts
@@ -8379,6 +8431,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 36.83) (xy 109.22 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d78790e0-f4a0-4a3c-8c9b-c336375b0a76")
+	)
+	(wire
+		(pts
 			(xy 270.51 140.97) (xy 270.51 156.21)
 		)
 		(stroke
@@ -8507,6 +8569,16 @@
 			(type default)
 		)
 		(uuid "e816d48c-5f9f-48f3-9d00-a8be47eb0771")
+	)
+	(wire
+		(pts
+			(xy 107.95 48.26) (xy 109.22 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e86a9ff4-0923-4f4b-a45f-f5b1f480c18a")
 	)
 	(wire
 		(pts
@@ -8641,7 +8713,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 39.37) (xy 110.49 39.37)
+			(xy 107.95 39.37) (xy 109.22 39.37)
 		)
 		(stroke
 			(width 0)
@@ -8865,30 +8937,6 @@
 			)
 		)
 	)
-	(global_label "OkHs"
-		(shape input)
-		(at 110.49 36.83 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "161145ae-c5ec-4879-bd76-cbf829dde016")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.1924 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "R2"
 		(shape input)
 		(at 165.1 154.94 0)
@@ -8926,30 +8974,6 @@
 		(uuid "1e0c8b05-d62a-4e87-abff-07922b1ba547")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 171.8347 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "AMS"
-		(shape input)
-		(at 110.49 39.37 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "26bab259-3216-4bf7-acf4-f3a673d3dd1a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.2247 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9177,6 +9201,30 @@
 			)
 		)
 	)
+	(global_label "AMS"
+		(shape input)
+		(at 110.49 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "91269b2d-1a42-460f-af85-3d39c4239ce1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 117.2247 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "LM_logic"
 		(shape input)
 		(at 137.16 160.02 180)
@@ -9342,6 +9390,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "OkHs"
+		(shape input)
+		(at 110.49 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fa0c38bd-f8cd-4575-931d-a95f30b05ba5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 118.1924 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -13364,6 +13436,86 @@
 			(project "Latch_AMS_IMD"
 				(path "/e21475d3-34e8-465a-a97c-4656c3f3ec1e"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 102.87 48.26 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77899ca7-2859-46b9-a6ca-f89d41ef0f6d")
+		(property "Reference" "J10"
+			(at 102.87 43.942 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Socket"
+			(at 103.505 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+			(at 102.87 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 102.87 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "aa7b728a-4b10-475f-a24e-90843436b877")
+		)
+		(pin "1"
+			(uuid "501ccf3b-b523-4b26-8a5a-35b970a119fe")
+		)
+		(instances
+			(project "Latch_AMS_IMD"
+				(path "/e21475d3-34e8-465a-a97c-4656c3f3ec1e"
+					(reference "J10")
 					(unit 1)
 				)
 			)
