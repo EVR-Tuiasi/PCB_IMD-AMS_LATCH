@@ -797,7 +797,7 @@
         "uuid": "e21475d3-34e8-465a-a97c-4656c3f3ec1e"
       }
     ],
-    "used_designators": "AMSOK1,C1-7,K1-4,#PWR1-49,#PWR51-53,D1-6,R1-24,J1-8,J10,DDAIR1-2,IC1-2,IMDOK1,Q1-2,U1-3,TP1-5",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
