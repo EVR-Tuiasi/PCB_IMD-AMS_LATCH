@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "RT314005_2"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "RT314005_2")
+        (spec "default")
+    )
+)

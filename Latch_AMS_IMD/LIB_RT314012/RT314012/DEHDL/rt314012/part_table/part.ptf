@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'RT314012'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET";
+{========================================================================================}
+ "TE Connectivity", "RT314012" (!) = "", "RT314005_2", "Other", "655-RT314012", "https://www.mouser.co.uk/ProductDetail/TE-Connectivity-PB/RT314012?qs=h4sDRd%2FXttjfRhAgOQMm4w%3D%3D", "RELAY 12VDC/16A 1RT", "http://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FRT1%7F1014%7Fpdf%7FEnglish%7FENG_DS_RT1_1014.pdf%7F9-1393239-5"
+END_PART
+
+END.

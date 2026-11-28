@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LM239AQDRG4Q1
+D Automotive precision quad differential comparator, industrial grade
+K
+F http://www.ti.com/lit/gpn/lm239a-q1
+$ENDCMP
+#
+#End Doc Library

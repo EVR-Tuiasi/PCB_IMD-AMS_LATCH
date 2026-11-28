@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'LM239AQDRG4Q1'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Texas Instruments", "LM239AQDRG4Q1" (!) = "", "SOIC127P600X175-14N", "Small Outline Packages", "595-LM239AQDRG4Q1", "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LM239AQDRG4Q1?qs=O1dwhy606JdABvFMT0gbfw%3D%3D", "Automotive precision quad differential comparator, industrial grade", "http://www.ti.com/lit/gpn/lm239a-q1", "1.75 mm"
+END_PART
+
+END.

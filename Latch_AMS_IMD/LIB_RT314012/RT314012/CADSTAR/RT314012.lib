@@ -1,0 +1,16 @@
+.RT314012 :1 ;RELAY 12VDC/16A 1RT
+RT314005_2
+*STM K
+*NGS
+*PLB 1="A1" 2="12_1" 3="11_1" 4="14_1" 5="14_2" 6="11_2" 7="12_2" 8="A2"
+*MXP 8
+*DFN RT314012
+~!Mouser Part Number (655-RT314012)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/TE-Connectivity-PB/RT314012?qs=h4sDRd%2FXttjfRhAgOQMm4w%3D%3D)
+~!Manufacturer_Name (TE Connectivity)
+~!Manufacturer_Part_Number (RT314012)
+~!Link Datasheet (http://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7FRT1%7F1014%7Fpdf%7FEnglish%7FENG_DS_RT1_1014.pdf%7F9-1393239-5)
+~!Height (-)
+~!3D_Model (RT314012)
+RT314012
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 

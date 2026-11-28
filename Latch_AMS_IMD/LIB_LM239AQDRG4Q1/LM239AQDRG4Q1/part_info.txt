@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=LM239AQDRG4Q1
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=14
+Version=2.1
+Released=2020-01-16 13:20:39
+Downloaded=2026-11-02 23:45:34
+3D=Y

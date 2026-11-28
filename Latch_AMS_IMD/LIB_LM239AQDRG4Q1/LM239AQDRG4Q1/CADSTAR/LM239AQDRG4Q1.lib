@@ -1,0 +1,16 @@
+.LM239AQDRG4Q1 :1 ;Automotive precision quad differential comparator, industrial grade
+SOIC127P600X175-14N
+*STM IC
+*NGS
+*PLB 1="1OUT" 2="2OUT" 3="VCC" 4="2IN-" 5="2IN+" 6="1IN-" 7="1IN+" 8="3IN-" 9="3IN+" 10="4IN-" 11="4IN+" 12="GND" 13="OUT4" 14="OUT3"
+*MXP 14
+*DFN LM239AQDRG4Q1
+~!Mouser Part Number (595-LM239AQDRG4Q1)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LM239AQDRG4Q1?qs=O1dwhy606JdABvFMT0gbfw%3D%3D)
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (LM239AQDRG4Q1)
+~!Link Datasheet (http://www.ti.com/lit/gpn/lm239a-q1)
+~!Height (1.75mm)
+~!3D_Model (LM239AQDRG4Q1)
+LM239AQDRG4Q1
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 14.1!U 13.1!U 12.1!U 11.1!U 10.1!U 9.1!U 8.1!U 

@@ -1,0 +1,9 @@
+Manufacturer=TE Connectivity
+PartNumber=RT314012
+PartCategory=Relay or Contactor
+PackageCategory=Other
+PinCount=8
+Version=2.1
+Released=2017-06-28 10:24:17
+Downloaded=2026-11-17 00:05:52
+3D=Y
