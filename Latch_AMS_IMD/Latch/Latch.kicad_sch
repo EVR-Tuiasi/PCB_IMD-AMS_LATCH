@@ -1299,6 +1299,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Timer:NE555D"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3606,6 +3705,12 @@
 		(uuid "3a65c398-5721-47c5-8a47-8663431c1007")
 	)
 	(junction
+		(at 231.14 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c6d3bad-44fd-4d85-9e2c-54357d407976")
+	)
+	(junction
 		(at 142.24 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3718,6 +3823,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e53fabf4-841a-4f63-ba5a-26b1209d0d1f")
+	)
+	(junction
+		(at 265.43 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f67ed617-a848-4a1a-8798-281c16a1c70b")
 	)
 	(no_connect
 		(at 107.95 170.18)
@@ -4139,6 +4250,16 @@
 	)
 	(wire
 		(pts
+			(xy 231.14 44.45) (xy 231.14 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d2d8b52-3ee9-410f-9b20-11894d535df8")
+	)
+	(wire
+		(pts
 			(xy 173.99 72.39) (xy 173.99 74.93)
 		)
 		(stroke
@@ -4149,7 +4270,17 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 40.64) (xy 220.98 40.64)
+			(xy 265.43 54.61) (xy 265.43 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "617ae496-3925-4782-988a-b980d090eb24")
+	)
+	(wire
+		(pts
+			(xy 234.95 40.64) (xy 231.14 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4599,6 +4730,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 40.64) (xy 257.81 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab1e0126-c0b1-4f0e-b280-dadfa7b323b8")
+	)
+	(wire
+		(pts
 			(xy 53.34 123.19) (xy 53.34 125.73)
 		)
 		(stroke
@@ -4629,7 +4770,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 40.64) (xy 257.81 40.64)
+			(xy 270.51 40.64) (xy 265.43 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4676,6 +4817,16 @@
 			(type default)
 		)
 		(uuid "be176399-636c-4bf8-8f1e-6eb7a57a0e4f")
+	)
+	(wire
+		(pts
+			(xy 265.43 44.45) (xy 265.43 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf114c7b-0cc9-4505-85dd-043623c52eb7")
 	)
 	(wire
 		(pts
@@ -4936,6 +5087,26 @@
 			(type default)
 		)
 		(uuid "e3eec94a-b531-488a-a573-db956a7e5687")
+	)
+	(wire
+		(pts
+			(xy 231.14 40.64) (xy 220.98 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5fe4213-fa00-4584-baf2-716844c3f5d8")
+	)
+	(wire
+		(pts
+			(xy 231.14 54.61) (xy 231.14 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e76761ce-83ff-4d4f-aee1-751285560d0e")
 	)
 	(wire
 		(pts
@@ -5368,7 +5539,7 @@
 		(uuid "aa381e93-364a-4098-a310-1d86a350b41e")
 	)
 	(label "AMS_RST"
-		(at 261.62 40.64 0)
+		(at 270.51 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5398,7 +5569,7 @@
 		(uuid "b793ab95-a3c7-4955-86ee-3f007fe5f2a5")
 	)
 	(label "IMD_RST"
-		(at 224.79 40.64 0)
+		(at 234.95 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5655,7 +5826,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "560"
+		(property "Value" "10k"
 			(at 252.73 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5792,6 +5963,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 265.43 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0553eb14-fa0f-4ba6-aa62-0ca994844412")
+		(property "Reference" "R21"
+			(at 267.97 46.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 268.224 45.212 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 263.652 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 265.43 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7e2de141-6563-4799-97ef-c4122ce9a08c")
+		)
+		(pin "1"
+			(uuid "dd6fffd5-28e6-4bd6-8475-92ace88bdb07")
+		)
+		(instances
+			(project "Latch"
+				(path "/ddd31b7d-8fc0-41ca-bb56-2018522c0a73"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 24.13 24.13 180)
 		(unit 1)
@@ -5864,6 +6116,87 @@
 			(project "Latch"
 				(path "/ddd31b7d-8fc0-41ca-bb56-2018522c0a73"
 					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 231.14 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07884832-e3a7-4eec-ac48-e6135ccf4837")
+		(property "Reference" "R20"
+			(at 233.68 46.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 233.934 45.212 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 229.362 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 231.14 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "69d0ffa2-2b1a-49a2-8d47-a78ac85b3789")
+		)
+		(pin "1"
+			(uuid "f5c4ad17-8b21-42f4-adaa-970b23326b90")
+		)
+		(instances
+			(project "Latch"
+				(path "/ddd31b7d-8fc0-41ca-bb56-2018522c0a73"
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -6482,7 +6815,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "560"
+		(property "Value" "10k"
 			(at 252.73 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9012,6 +9345,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 125.73 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ae849a6-fe16-4d91-b712-9366b7376864")
+		(property "Reference" "H4"
+			(at 128.27 33.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 128.27 35.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 125.73 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 125.73 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Latch"
+				(path "/ddd31b7d-8fc0-41ca-bb56-2018522c0a73"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 69.85 170.18 0)
 		(unit 1)
@@ -9332,6 +9741,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 125.73 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "628567ce-ec03-4fe5-8cce-8195dc566c38")
+		(property "Reference" "H2"
+			(at 128.27 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 128.27 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 125.73 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 125.73 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Latch"
+				(path "/ddd31b7d-8fc0-41ca-bb56-2018522c0a73"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 139.7 77.47 180)
 		(unit 1)
@@ -9435,7 +9920,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "500"
+		(property "Value" "1k"
 			(at 223.774 32.512 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10523,6 +11008,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 265.43 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "82b3ecb7-d7f9-47ee-8f5f-015849002bd7")
+		(property "Reference" "#PWR053"
+			(at 265.43 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 265.43 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 265.43 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 265.43 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06ebe1e1-377f-47a1-8b77-85a0b0f185bf")
+		)
+		(instances
+			(project "Latch"
+				(path "/ddd31b7d-8fc0-41ca-bb56-2018522c0a73"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 39.37 36.83 0)
 		(unit 1)
 		(body_style 1)
@@ -11003,6 +11566,82 @@
 			(project "Latch"
 				(path "/ddd31b7d-8fc0-41ca-bb56-2018522c0a73"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 125.73 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8c3bf8b1-ebcd-4b34-a670-8dd4f8dbd7d0")
+		(property "Reference" "H5"
+			(at 128.27 38.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 128.27 40.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 125.73 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 125.73 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Latch"
+				(path "/ddd31b7d-8fc0-41ca-bb56-2018522c0a73"
+					(reference "H5")
 					(unit 1)
 				)
 			)
@@ -11992,7 +12631,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "500"
+		(property "Value" "1k"
 			(at 260.604 32.512 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12296,10 +12935,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b9701e1d-4407-4f56-b9da-8e79dbcb7473")
 		(property "Reference" "Q9"
-			(at 224.79 46.9899 0)
+			(at 212.852 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12310,7 +12948,7 @@
 			)
 		)
 		(property "Value" "2N7002"
-			(at 224.79 49.5299 0)
+			(at 211.074 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12848,6 +13486,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 125.73 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5f7e104-f02a-4e5b-9b39-8712c29242dd")
+		(property "Reference" "H3"
+			(at 128.27 27.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 128.27 30.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 125.73 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 125.73 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Latch"
+				(path "/ddd31b7d-8fc0-41ca-bb56-2018522c0a73"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 91.44 71.12 180)
 		(unit 1)
@@ -13260,10 +13974,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d8e35fda-60df-4a70-a531-56a22b7dd3af")
 		(property "Reference" "Q5"
-			(at 261.62 46.9899 0)
+			(at 247.396 50.038 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13274,7 +13987,7 @@
 			)
 		)
 		(property "Value" "2N7002"
-			(at 261.62 49.5299 0)
+			(at 247.396 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14584,6 +15297,84 @@
 			(project "Latch"
 				(path "/ddd31b7d-8fc0-41ca-bb56-2018522c0a73"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 231.14 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f8953fe1-aef1-4aea-bdd3-07cb3daab69a")
+		(property "Reference" "#PWR052"
+			(at 231.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 231.14 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 231.14 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 231.14 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e9bbfc86-b6b5-4c55-b8d7-bd15ca621148")
+		)
+		(instances
+			(project "Latch"
+				(path "/ddd31b7d-8fc0-41ca-bb56-2018522c0a73"
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
