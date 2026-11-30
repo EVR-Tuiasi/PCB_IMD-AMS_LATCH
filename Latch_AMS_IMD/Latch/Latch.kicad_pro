@@ -172,7 +172,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -184,7 +183,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -196,7 +194,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -520,8 +517,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -529,7 +526,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "D:/EVR_2027/Electra/GBR/7.IMD_AMS_Latch",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -800,7 +797,7 @@
         "uuid": "ddd31b7d-8fc0-41ca-bb56-2018522c0a73"
       }
     ],
-    "used_designators": "#FLG1-5,#PWR1-70,AMS_COMP1,AMS_SEMNAL1,B.RST_AMS1-2,B.RST_IMD1-2,C1-19,D1,Err_AMS1,Err_IMD1,H1-5,IC1,IMD_COMP1,IMD_SEMNAL1,J1-5,K1-2,L1-2,LED_AMS1,LED_IMD1-2,Power_12V1-2,Q1-9,R1-26,SC1,SC_CON1,SC_CONN1,SC_IN1,SC_OUT1,TP1-7,U1-5",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
